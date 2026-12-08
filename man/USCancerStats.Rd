@@ -14,7 +14,7 @@ US Incidence, mortality, and survival statistics for 20 solid tumor types.
     \item{\code{site}}{The site (or organ) of the cancer.}
     \item{\code{survival}}{Absolute change in site-specific five-year survival.}
     \item{\code{mortality}}{Percentage change in site-specific mortality.}
-    \item{\code{incidence}}{Percentage change in sit-specific incidence.}
+    \item{\code{incidence}}{Percentage change in site-specific incidence.}
   }
 }
 \details{

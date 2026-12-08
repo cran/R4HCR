@@ -18,7 +18,7 @@ A simplified version of the data set printed in Klein and Moeschberger, 2003. Br
   }
 }
 \details{
-Bone marrow transplants are a standard treatment for acute leukemia.Recovery following bone marrow transplantation is a complex process and prognosis may depend on a number of different risk factors. Transplantation can be considered a failure when a patient's leukemia returns (relapse) or when he or she dies while in remission (treatment related death).
+Bone marrow transplants are a standard treatment for acute leukemia. Recovery following bone marrow transplantation is a complex process and prognosis may depend on a number of different risk factors. Transplantation can be considered a failure when a patient's leukemia returns (relapse) or when he or she dies while in remission (treatment related death).
 }
 \source{
 Klein, J.P. and Moeschberger, M.L., 2003. Survival analysis: techniques for censored and truncated data (Vol. 1230). New York: Springer.
@@ -26,12 +26,7 @@ Klein, J.P. and Moeschberger, M.L., 2003. Survival analysis: techniques for cens
 \references{
 see also
 
-Copelan,Biggs, Thompson, et al, Treatment for Acute Myelocytic Leukemia With Allogeneic Bone Marrow Transplantation Following Preparation With BuCy2, Blood, Volume 78, Issue 3, 1991, Pages 838-843, ISSN 0006-4971,
-
-and
-
-\url{https://www.medicine.mcgill.ca/epidemiology/hanley/bios602/Klein-Moeschberger/Klein-Moeschberger-ch01.pdf}
-}
+Copelan, E.A., Biggs, J.C., Thompson, J.M., Crilley, P., Szer, J., Klein, J.P., Kapoor, N., Avalos, B.R., Cunningham, I. and Atkinson, K., 1991. Treatment for acute myelocytic leukemia with allogeneic bone marrow transplantation following preparation with BuCy2.}
 \examples{
 data(BMT, package = "R4HCR")
 

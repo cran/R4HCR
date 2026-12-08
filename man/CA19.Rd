@@ -22,7 +22,7 @@ Data from a diagnostic accuracy review of imaging techniques and tumor markers f
 Protein cancer antigen 19-9 (CA 19-9) is a test used to monitor response to treatment for cancers such as pancreatic, Bile duct, Colorectal, Stomach, Ovarian and Bladder cancer.
 }
 \references{
-Niederau C, Grendell JH. Diagnosis of pancreatic carcinoma. Imaging techniques and tumor markers. Pancreas. 1992;7(1):66-86. \doi{doi: 10.1097/00006676-199201000-00011}. PMID: 1557348.
+Niederau C, Grendell JH. Diagnosis of pancreatic carcinoma. Imaging techniques and tumor markers. Pancreas. 1992;7(1):66-86. \doi{10.1097/00006676-199201000-00011}. PMID: 1557348.
 }
 \examples{
 require(mada)

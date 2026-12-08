@@ -5,7 +5,7 @@
 Volatile Substance Abuse Mortality in Great Britain, 1971-83.
 }
 \description{
-Mortaility associated with volatile substance abuse (VSA).This study collated all known death associated with VSA from 1971 to 1983 (inclusively).
+Mortality associated with volatile substance abuse (VSA).This study collated all known death associated with VSA from 1971 to 1983 (inclusively).
 }
 \usage{VSA}
 \format{

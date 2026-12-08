@@ -25,12 +25,12 @@ Bland, J.M. and Altman, D.G., 1996. Measurement error proportional to the mean. 
 \examples{
 data(Cotinine, package = "R4HCR")
 
-mean <- rowMeans(Cotinine[,c(2,3)])
+avg.cotinine <- rowMeans(Cotinine[,c(2,3)])
 
-range <- abs(Cotinine[,2] - Cotinine[,3])
+range.cotinine <- abs(Cotinine[,2] - Cotinine[,3])
 
 # error vs the mean.
-plot(mean,range, pch=16, xlab = "Average of first and second measurement")
+plot(avg.cotinine,range.cotinine, pch=16, xlab = "Average of first and second measurement")
 
 }
 \keyword{datasets}

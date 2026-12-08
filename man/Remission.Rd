@@ -15,7 +15,7 @@ Duration of remission for acute leukemia patients on active treatment or placebo
     \item{\code{wbc}}{log white-blood cell count (WBC).}
     \item{\code{time}}{Time to event, where the event is either relapse or loss to follow up.}
     \item{\code{event}}{Indicator of event type, either \code{Relapse} or \code{Censored}.}
-    \item{\code{grp}}{Treatment group (\code{6-MP} = allocated to active treament, or \code{Placebo}).}
+    \item{\code{grp}}{Treatment group (\code{6-MP} = allocated to active treatment, or \code{Placebo}).}
     }
   }
 \details{

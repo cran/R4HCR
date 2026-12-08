@@ -14,7 +14,7 @@ The objective of this study was to evaluate the diagnostic accuracy of CIN2+ det
     \item{\code{hpv16}}{\code{negative} or \code{positive} for HPV16.}
     \item{\code{hpv1845}}{HPV18 and/or HPV45 (\code{present} or \code{absent})}
     \item{\code{hpvother}}{Other high-risk HPV types (\code{present} or \code{absent}).}
-    \item{\code{naked_via}}{Convential visual assessment using naked eye alone (\code{negative}, \code{positive}).}
+    \item{\code{naked_via}}{Conventional visual assessment using naked eye alone (\code{negative}, \code{positive}).}
     \item{\code{smart_via}}{Digital VIA result (\code{negative} or \code{positive}).}
     \item{\code{treatment}}{Decision to treat (\code{no} or \code{yes}).}
     \item{\code{combined_via}}{Combined naked-eye and digital VIA diagnosis (\code{neither positive} or \code{either positive}).}

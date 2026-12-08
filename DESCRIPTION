@@ -1,17 +1,21 @@
 Package: R4HCR
-Version: 0.1
-Date: 2024-09-09
-Title: R for Health Care Research
-Authors@R: person(given = c("Jason", "L."),family = "Oke",role = c("aut", "cre", "cph"),email = "jasonoke98@gmail.com",comment = c(ORCID = "0000-0003-3467-6677"))
-Description: A collection of datasets that accompany the forthcoming book "R for Health Care Research". 
+Version: 0.2
+Date: 2026-11-24
+Title: R for HealthCare Research
+Authors@R: person(given = c("Jason", "L."),family = "Oke",role = c("aut", "cre", "cph"),email = "jason.oke@phc.ox.ac.uk",comment = c(ORCID = "0000-0003-3467-6677"))
+Description: A collection of datasets that accompany the book "R for HealthCare Research volumes I and II". 
 Depends: R (>= 4.4.0)
 License: MIT + file LICENSE
 LazyData: true
 Encoding: UTF-8
 Imports: irr, mada, meta, metafor, survival
+Config/roxygen2/version: 8.1.1
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2024-09-13 12:10:33 UTC; okejx
-Author: Jason L. Oke [aut, cre, cph] (<https://orcid.org/0000-0003-3467-6677>)
-Maintainer: Jason L. Oke <jasonoke98@gmail.com>
+Packaged: 2026-12-08 10:37:42 UTC; jasono
+Author: Jason L. Oke [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0003-3467-6677>)
+Maintainer: Jason L. Oke <jason.oke@phc.ox.ac.uk>
 Repository: CRAN
-Date/Publication: 2024-09-16 07:50:07 UTC
+Date/Publication: 2026-12-08 12:30:02 UTC

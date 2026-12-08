@@ -11,8 +11,8 @@ Cardiac output measured using Doppler echocardiography by two different observer
 \format{
   A data frame with 23 observations on the following 2 variables.
   \describe{
-    \item{\code{A}}{Cardiac ouput measured by observer A (litres/minute).}
-    \item{\code{B}}{Cardiac ouput measured by observer B (litres/minute).}
+    \item{\code{A}}{Cardiac output measured by observer A (litres/minute).}
+    \item{\code{B}}{Cardiac output measured by observer B (litres/minute).}
   }
 }
 \details{

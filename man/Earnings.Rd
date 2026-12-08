@@ -18,7 +18,7 @@ Data from a survey of adult Americans in 1994.
   }
 }
 \details{
-This is a subset of the data was used in a number of regression examples in Data analysis using regression and multilevel/hierarchical models by Gelman and Hill (2006).
+This is a subset of the data used in a number of regression examples in Data analysis using regression and multilevel/hierarchical models by Gelman and Hill (2006).
 }
 \source{
 \url{http://www.stat.columbia.edu/~gelman/arm/software/}

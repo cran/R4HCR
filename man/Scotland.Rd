@@ -9,8 +9,8 @@ The number of deaths registered in Scotland per week for the first 42 weeks of 2
 \format{
   A matrix with five rows and 42 columns.
   \describe{
-    \item{\code{rows}}{Cancer, Dementia, Respiratory, SARS-Cov2 and Other causes of death.}
-    \item{\code{columns}}{Regsitration Weeks (Wk1 - Wk42).}
+    \item{\code{rows}}{Cancer, Dementia, Respiratory, Covid-19 and Other causes of death.}
+    \item{\code{columns}}{Registration Weeks (Wk1 - Wk42).}
   }
 }
 \source{
@@ -23,7 +23,7 @@ data(Scotland, package = "R4HCR")
 # A stacked barplot.
 barplot(Scotland,
         legend.text = c("Cancer","Dementia/Alzheimers",
-                        "Circulatory","Respiratory","Covid-19","Other"),
+                        "Respiratory","Covid-19","Other"),
         beside = FALSE,
         cex.names = 0.8,
         angle = c(45,90,135,180,215),

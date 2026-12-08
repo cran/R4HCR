@@ -2,7 +2,7 @@
 \alias{Duplex}
 \docType{data}
 \title{
-Duplex Ultrasonography for Detecting Peripheral Aterial Disease.
+Duplex Ultrasonography for Detecting Peripheral Arterial Disease.
 }
 \description{
 Diagnostic performance of duplex and color-guided duplex for detecting peripheral arterial disease (PAD) in 14 studies. PAD is defined as stenosis of 50-99\% or an occlusion.
@@ -20,7 +20,10 @@ Diagnostic performance of duplex and color-guided duplex for detecting periphera
   }
 }
 \source{
-de Vries SO, Hunink MG, Polak JF. Summary receiver operating characteristic curves as a technique for meta-analysis of the diagnostic performance of duplex ultrasonography in peripheral arterial disease. Acad Radiol. 1996 Apr;3(4):361-9. \url{doi: 10.1016/s1076-6332(96)80257-1.} PMID: 8796687.
+de Vries SO, Hunink MG, Polak JF. Summary receiver operating characteristic 
+curves as a technique for meta-analysis of the diagnostic performance of 
+duplex ultrasonography in peripheral arterial disease. 
+Acad Radiol. 1996 Apr;3(4):361-9. \doi{10.1016/S1076-6332(96)80257-1} PMID: 8796687.
 }
 \examples{
 require(metafor); require(meta)
@@ -47,8 +50,7 @@ Duplex <- within(Duplex,
 
 ma <- metagen(TE = yi, seTE = vi, data = Duplex,sm = "OR")
 
-metareg(ma, formula = S,method = "FE")
-
+metareg(ma, formula = S, method.tau = "FE")
 
 }
 \keyword{datasets}
